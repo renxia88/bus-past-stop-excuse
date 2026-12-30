@@ -9,9 +9,10 @@ import os
 import stat
 
 EXCUSE = (
-    "Sorry I sailed past your stop, but the light turned green, my "
-    "schedule started honking at me, and I briefly mistook your raised "
-    "hand for someone waving goodbye to an ex."
+    "Sorry I sailed past your stop — the light turned green, my "
+    "schedule started honking at me, and for one dramatic second I "
+    "mistook your raised hand for someone waving goodbye to an ex "
+    "in a slow-motion movie scene."
 )
 
 
